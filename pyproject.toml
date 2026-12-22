@@ -33,10 +33,10 @@ Issues = "https://github.com/BluntforceRiot/groove-serpent/issues"
 [dependency-groups]
 dev = [
   "flake8==7.5.0",
-  "mypy==2.4.1",
+  "mypy==2.5.0",
   "numpy==2.4.6",
   "pytest==9.2.0",
-  "ruff==0.17.6",
+  "ruff==0.17.8",
 ]
 
 [project.scripts]
