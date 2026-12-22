@@ -531,7 +531,7 @@ def _repair_channel(
         return np.zeros(length, dtype=np.float64)
     # A final stability guard only constrains an extrapolator that has exceeded
     # every nearby clean sample by an implausibly large margin.
-    return np.clip(fill, -4.0 * peak, 4.0 * peak)
+    return np.asarray(np.clip(fill, -4.0 * peak, 4.0 * peak), dtype=np.float64)
 
 
 def _normalize_repair_intervals(
